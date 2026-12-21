@@ -1,3 +1,5 @@
+<img src="assets/stamp.png" alt="Marcos Vicente, dev and designer" width="130" align="right" />
+
 # 👋 Hola, soy Marcos
 
 ### Senior product engineer focused on frontend and growth
@@ -25,7 +27,7 @@ const marcos = {
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="left" width="33%" valign="top">
       <a href="https://palabrexo.vercel.app/">
         <img src="assets/palabrexo.jpg" alt="Palabrexo" width="100%" />
       </a>
@@ -34,7 +36,7 @@ const marcos = {
       <br />
       Galician word puzzle game built with Nuxt 3
     </td>
-    <td align="center" width="33%">
+    <td align="left" width="33%" valign="top">
       <a href="https://aguia-design.netlify.app/">
         <img src="assets/aguia.jpg" alt="Aguia" width="100%" />
       </a>
@@ -43,7 +45,7 @@ const marcos = {
       <br />
       Lightweight CSS framework
     </td>
-    <td align="center" width="33%">
+    <td align="left" width="33%" valign="top">
       <a href="https://www.storybeat.com/">
         <img src="assets/storybeat.jpg" alt="Storybeat" width="100%" />
       </a>
