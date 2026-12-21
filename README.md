@@ -3,9 +3,9 @@
   <img src="assets/stamp.png" alt="Marcos Vicente, dev and designer" width="130" align="right" />
 </picture>
 
-# 👋 Hola, soy Marcos
+### 👋 Ola, son Marcos
 
-### Senior product engineer focused on frontend and growth
+**Senior product engineer focused on frontend and growth**
 
 📍 Galicia, Spain · ☕ Coffee powered · 🎨 Designer by passion
 
