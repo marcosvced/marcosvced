@@ -23,11 +23,37 @@ const marcos = {
 
 ## ✨ Selected projects
 
-🕹️ **Palabrexo** · Galician word puzzle game built with Nuxt 3
-
-🎨 **Aguia** · lightweight CSS framework
-
-🎵 **Storybeat** · website and custom CMS for a music stories app
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://palabrexo.vercel.app/">
+        <img src="assets/palabrexo.jpg" alt="Palabrexo" width="100%" />
+      </a>
+      <br />
+      🕹️ <strong><a href="https://palabrexo.vercel.app/">Palabrexo</a></strong>
+      <br />
+      Galician word puzzle game built with Nuxt 3
+    </td>
+    <td align="center" width="33%">
+      <a href="https://aguia-design.netlify.app/">
+        <img src="assets/aguia.jpg" alt="Aguia" width="100%" />
+      </a>
+      <br />
+      🎨 <strong><a href="https://aguia-design.netlify.app/">Aguia</a></strong>
+      <br />
+      Lightweight CSS framework
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.storybeat.com/">
+        <img src="assets/storybeat.jpg" alt="Storybeat" width="100%" />
+      </a>
+      <br />
+      🎵 <strong><a href="https://www.storybeat.com/">Storybeat</a></strong>
+      <br />
+      Website and custom CMS for a music stories app
+    </td>
+  </tr>
+</table>
 
 ## 🔗 Elsewhere
 
