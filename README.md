@@ -22,4 +22,4 @@ I work mainly with **Vue, Nuxt and TypeScript**, and also with React and other f
 
 ## 🔗 Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/marcosvced) · [Instagram](https://www.instagram.com/marcosvced/)
+[LinkedIn](https://www.linkedin.com/in/marcosvced) · [Instagram](https://www.instagram.com/devlermve/)
