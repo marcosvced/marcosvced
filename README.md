@@ -1,19 +1,25 @@
-# Marcos Vicente Espasandín
+# 👋 Hola, soy Marcos
 
-Senior product engineer focused on frontend and growth, based in Galicia, Spain. I have more than 10 years of experience building web products with Vue, Nuxt and TypeScript, and I also work with React and other frontend frameworks. I started as a backend developer in Java, grew into frontend, and became a designer by passion, learning it on my own.
+### Senior product engineer focused on frontend and growth
 
-Most recently I worked at Voicemod, where I led Voicelab two months after joining, built the frontend of its first in app purchase experience with premium licensed content, and shipped more than 12 A/B conversion experiments on its Tuna website while owning technical SEO. Before that I was the sole frontend engineer at Storybeat, where I designed and built the website of an app with more than 10 million downloads, in 5 languages.
+📍 Galicia, Spain · 💼 10+ years building web products · 🎨 Designer by passion
 
-I care about clean architecture, accessibility, design systems and measurable product impact. Lately I have been building my own AI assisted development workflow, with reusable skills and specialised agents covering analysis, planning, execution and independent review.
+I work mainly with **Vue, Nuxt and TypeScript**, and also with React and other frontend frameworks. I started as a backend developer in Java, grew into frontend, and became a designer by passion, learning it on my own.
 
-## Selected projects
+🚀 Most recently at **Voicemod** I led Voicelab two months after joining, built the frontend of its first in app purchase experience with premium licensed content, and shipped more than 12 A/B conversion experiments on its Tuna website while owning technical SEO.
 
-**Palabrexo** is a Galician word puzzle game inspired by Wordle, built with Nuxt 3.
+🌱 Before that I was the sole frontend engineer at **Storybeat**, where I designed and built the website of an app with more than 10 million downloads, in 5 languages.
 
-**Aguia** is a lightweight CSS framework that gives you a starting point without fighting unnecessary default styles.
+🧭 I care about clean architecture, accessibility, design systems and measurable product impact. Lately I have been building my own AI assisted development workflow, with reusable skills and specialised agents covering analysis, planning, execution and independent review.
 
-**Storybeat** is the website I designed and built for a music stories app, with a custom CMS serving both the mobile app and the web.
+## ✨ Selected projects
 
-## Elsewhere
+🕹️ **Palabrexo** is a Galician word puzzle game inspired by Wordle, built with Nuxt 3.
+
+🎨 **Aguia** is a lightweight CSS framework that gives you a starting point without fighting unnecessary default styles.
+
+🎵 **Storybeat** is the website I designed and built for a music stories app, with a custom CMS serving both the mobile app and the web.
+
+## 🔗 Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/marcosvced) · [Instagram](https://www.instagram.com/marcosvced/)
