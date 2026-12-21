@@ -9,7 +9,9 @@
 
 **Senior product engineer focused on frontend and growth**
 
-📍 Galicia, Spain · ☕ Coffee powered · 🎨 Designer by passion
+📍 Galicia, Spain<br />
+☕ Coffee powered<br />
+🎨 Designer by passion
 
 <br clear="all" />
 
