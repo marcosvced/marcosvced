@@ -1,4 +1,7 @@
-<img src="assets/stamp.png" alt="Marcos Vicente, dev and designer" width="130" align="right" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stamp-white.png" />
+  <img src="assets/stamp.png" alt="Marcos Vicente, dev and designer" width="130" align="right" />
+</picture>
 
 # 👋 Hola, soy Marcos
 
