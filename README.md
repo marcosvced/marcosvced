@@ -32,38 +32,14 @@ const marcos = {
 
 ## ✨ Selected projects
 
-<table>
-  <tr>
-    <td align="left" width="33%" valign="top">
-      <a href="https://www.storybeat.com/">
-        <img src="assets/storybeat-rounded.png" alt="Storybeat" width="100%" />
-      </a>
-      <br />
-      <strong>Storybeat</strong> &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.storybeat.com/">Preview</a>
-      <br />
-      Designed and built the website of a social content app with 10M+ downloads.
-    </td>
-    <td align="left" width="33%" valign="top">
-      <a href="https://palabrexo.vercel.app/">
-        <img src="assets/palabrexo-rounded.png" alt="Palabrexo" width="100%" />
-      </a>
-      <br />
-      <strong>Palabrexo</strong> &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://palabrexo.vercel.app/">Preview</a>
-      <br />
-      Wordle style game in Galician, hexagonal architecture and Pinia.
-    </td>
-    <td align="left" width="33%" valign="top">
-      <a href="https://aguia-design.netlify.app/">
-        <img src="assets/aguia-rounded.png" alt="Aguia Design System" width="100%" />
-      </a>
-      <br />
-      <strong>Aguia Design System</strong> &nbsp;&nbsp; <a href="https://aguia-design.netlify.app/">Preview</a>
-      <br />
-      A simple responsive CSS framework with no JavaScript dependency.
-    </td>
-  </tr>
-</table>
+<a href="https://www.storybeat.com/"><img src="assets/storybeat-shape.png" alt="Storybeat" width="32%" /></a> <a href="https://palabrexo.vercel.app/"><img src="assets/palabrexo-shape.png" alt="Palabrexo" width="32%" /></a> <a href="https://aguia-design.netlify.app/"><img src="assets/aguia-shape.png" alt="Aguia Design System" width="32%" /></a>
+
+**[Storybeat](https://www.storybeat.com/)** · Designed and built the website of a social content app with 10M+ downloads.
+
+**[Palabrexo](https://palabrexo.vercel.app/)** · Wordle style game in Galician, hexagonal architecture and Pinia.
+
+**[Aguia Design System](https://aguia-design.netlify.app/)** · A simple responsive CSS framework with no JavaScript dependency.
 
 ## 🔗 Elsewhere
 
-<a href="https://www.linkedin.com/in/marcosvced"><img src="assets/linkedin.png" alt="LinkedIn" width="28" /></a> <a href="https://www.instagram.com/devlermve/"><img src="assets/instagram.png" alt="Instagram" width="28" /></a>
+<a href="https://www.linkedin.com/in/marcosvced"><img src="assets/linkedin.png" alt="LinkedIn" width="28" /></a> <a href="https://www.instagram.com/marcosvced"><img src="assets/instagram.png" alt="Instagram" width="28" /></a>
