@@ -11,6 +11,8 @@
 
 📍 Galicia, Spain · ☕ Coffee powered · 🎨 Designer by passion
 
+<br clear="all" />
+
 ```ts
 const marcos = {
   role: 'Senior Product Engineer',
