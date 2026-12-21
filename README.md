@@ -59,4 +59,4 @@ const marcos = {
 
 ## 🔗 Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/marcosvced) · [Instagram](https://www.instagram.com/devlermve/)
+<a href="https://www.linkedin.com/in/marcosvced"><img src="assets/linkedin.png" alt="LinkedIn" width="28" /></a> <a href="https://www.instagram.com/devlermve/"><img src="assets/instagram.png" alt="Instagram" width="28" /></a>
