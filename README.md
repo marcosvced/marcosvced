@@ -32,7 +32,31 @@ const marcos = {
 
 ## ✨ Selected projects
 
-<a href="https://www.storybeat.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/storybeat-card-dark-v3.png" /><img src="assets/storybeat-card-light-v3.png" alt="Storybeat" width="270" /></picture></a> <a href="https://palabrexo.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/palabrexo-card-dark-v3.png" /><img src="assets/palabrexo-card-light-v3.png" alt="Palabrexo" width="270" /></picture></a> <a href="https://aguia-design.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aguia-card-dark-v3.png" /><img src="assets/aguia-card-light-v3.png" alt="Aguia Design System" width="270" /></picture></a>
+<table>
+  <tr>
+    <td align="left" width="33%" valign="top">
+      <a href="https://www.storybeat.com/"><img src="assets/storybeat-shape.png" alt="Storybeat" width="100%" /></a>
+      <br />
+      <strong><a href="https://www.storybeat.com/">Storybeat</a></strong>
+      <br />
+      Designed and built the website of a social content app with 10M+ downloads.
+    </td>
+    <td align="left" width="33%" valign="top">
+      <a href="https://palabrexo.vercel.app/"><img src="assets/palabrexo-shape.png" alt="Palabrexo" width="100%" /></a>
+      <br />
+      <strong><a href="https://palabrexo.vercel.app/">Palabrexo</a></strong>
+      <br />
+      Wordle style game in Galician, hexagonal architecture and Pinia.
+    </td>
+    <td align="left" width="33%" valign="top">
+      <a href="https://aguia-design.netlify.app/"><img src="assets/aguia-shape.png" alt="Aguia Design System" width="100%" /></a>
+      <br />
+      <strong><a href="https://aguia-design.netlify.app/">Aguia Design System</a></strong>
+      <br />
+      A simple responsive CSS framework with no JavaScript dependency.
+    </td>
+  </tr>
+</table>
 
 ## 🔗 Elsewhere
 
